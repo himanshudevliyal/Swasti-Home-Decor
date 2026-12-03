@@ -1,0 +1,10 @@
+/* Needed on every page that has a backend form. .hp hides the spam trap. */
+.hp{position:absolute!important;left:-9999px;width:1px;height:1px;overflow:hidden}
+.form-msg{margin:8px 0 0;font-size:.88rem;line-height:1.45}
+.form-msg:empty{display:none}
+.form-msg.success,.form-msg.error{padding:10px 14px;border-radius:8px}
+.form-msg.success{background:#e8f4ec;color:#1d5c37}
+.form-msg.error{background:#fbeae8;color:#8d251b}
+.form-msg a{color:inherit;font-weight:600;text-decoration:underline}
+input.invalid,select.invalid,textarea.invalid,button.invalid{outline:2px solid #c0392b;outline-offset:0}
+[type="submit"]:disabled{opacity:.65;cursor:progress}

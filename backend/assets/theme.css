@@ -1,0 +1,75 @@
+/* Design tokens: change colours, type, spacing and radius here only. */
+:root{
+  /* ---- palette: deep green, warm brass, ivory ---- */
+  --primary:#1F4D43;
+  --primary-dark:#163830;
+  --primary-rgb:31,77,67;
+  --accent-brass:#A87B3F;
+  --accent-on-dark:#E3C48F;
+  --dark:#18332D;
+  --dark-2:#101E1B;
+  --shade-rgb:12,24,21;
+  --shade-soft-rgb:24,51,45;
+  --ink:#16211E;
+  --surface:#FFFFFF;
+  --surface-alt:#F7F5F0;
+  --surface-warm:#F1ECE2;
+  --line:#E4DFD5;
+  --sub-heading-color:#8C6431;
+  --heading-color:22,33,30;
+  --color-body:82,90,87;
+  --background:255,255,255;
+  --border-color:228,223,213;
+  --primary-button-background:31,77,67;
+  --primary-button-text-color:255,255,255;
+
+  /* ---- typography ---- */
+  --hd-font-family:"Faculty Glyphic",sans-serif;
+  --body-font-family:"Mona Sans",sans-serif;
+  --base-font-size:16px;
+  --text-font-weight:400;
+  --text-font-bold-weight:600;
+  --xsmall-font-size:13px;
+  --h1-font-size:60px;
+  --h2-font-size:44px;
+  --h3-font-size:32px;
+  --h4-font-size:27px;
+  --h5-font-size:22px;
+  --h6-font-size:19px;
+
+  /* ---- controls and shape ---- */
+  --button-border-radius:6px;
+  --block-border-radius:10px;
+  --font-weight-btn:600;
+  --font-size-btn:14px;
+  --button-height:52px;
+  --button-medium-height:44px;
+  --button-small-height:36px;
+  --form-input-field-height:50px;
+  --r-card:10px;
+  --r-lg:12px;
+  --radius:10px;
+  --radius-s:6px;
+  --shadow:0 10px 30px rgba(12,24,21,.08);
+  --ease:cubic-bezier(.22,.7,.2,1);
+  --container-max-width:1290px;
+  --space-section:104px;
+
+  /* ---- names used by the stylesheet ---- */
+  --bg:var(--surface);
+  --bg-alt:var(--surface-alt);
+  --text:var(--ink);
+  --muted:rgb(var(--color-body));
+  --accent:var(--primary);
+  --on-dark:#FFFFFF;
+  --white:#FFFFFF;
+  --border:var(--line);
+  --font-heading:var(--hd-font-family);
+  --font-body:var(--body-font-family);
+  --container:var(--container-max-width);
+}
+@media (max-width:1199px){:root{--h1-font-size:48px;--h2-font-size:34px;--h3-font-size:28px;--h4-font-size:23px;--h5-font-size:20px;--space-section:80px}}
+@media (max-width:767px){:root{--h1-font-size:40px;--h2-font-size:31px;--h3-font-size:25px;--h4-font-size:21px;--h5-font-size:19px;--xsmall-font-size:12px;--space-section:64px}}
+
+@font-face{font-family:'Faculty Glyphic';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/facultyglyphic-normal.woff2) format('woff2')}
+@font-face{font-family:'Mona Sans';font-style:normal;font-weight:300 700;font-display:swap;src:url(fonts/monasans-normal.woff2) format('woff2')}

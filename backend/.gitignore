@@ -1,0 +1,8 @@
+.env
+/vendor/
+/storage/logs/*
+/storage/purifier/*
+/uploads/posts/*
+/uploads/products/*
+!.gitkeep
+*.log

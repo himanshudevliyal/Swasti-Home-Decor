@@ -1,0 +1,10 @@
+Options -Indexes
+<IfModule mod_rewrite.c>
+RewriteEngine On
+# only the admin pages, api/, assets/ and uploads/ are public
+RewriteRule (^|/)\.(?!well-known) - [F,L]
+RewriteRule ^(core|database|storage|vendor)(/|$) - [F,L]
+RewriteRule ^(config|init)\.php$ - [F,L]
+RewriteRule ^_ - [F,L]
+RewriteRule \.(sql|log|json|lock|md|example|phar)$ - [F,L,NC]
+</IfModule>

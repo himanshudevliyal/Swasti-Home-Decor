@@ -1,0 +1,13 @@
+backend/.env
+backend/vendor/
+backend/storage/logs/*
+backend/storage/purifier/*
+backend/uploads/posts/*
+backend/uploads/products/*
+!.htaccess
+!.gitkeep
+*.bak
+*.log
+backend/storage/admin-passwords.txt
+backend/uploads/pages/*
+!backend/uploads/pages/.gitkeep
